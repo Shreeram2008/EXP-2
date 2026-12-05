@@ -1,8 +1,8 @@
 ## EXPERIMENT NO. 2 – OCC AND LOAD CHARACTERISTICS OF D.C. SHUNT GENERATOR
 
-| **Name:** | | **Reg. No.:** | |
+| **Name:** | shreeram s| **Reg. No.:** |26019122 |
 |---|---|---|---|
-| **Date:** | | **Batch / Section:** | |
+| **Date:** | 4/12/2026 **Batch / Section:** | 260DJ102|
 
 ---
 
@@ -56,7 +56,9 @@ To conduct the open circuit and load test on a D.C. shunt generator and to obtai
 
 ## CIRCUIT DIAGRAM
 
-*[ Insert the circuit diagram here ]*
+<img width="1600" height="771" alt="WhatsApp Image 2026-12-06 at 1 08 36 AM" src="https://github.com/user-attachments/assets/62d63fb6-5fc7-47e8-87c7-2c0d12206859" />
+<img width="1600" height="687" alt="WhatsApp Image 2026-12-06 at 1 09 20 AM" src="https://github.com/user-attachments/assets/6865ba0a-09de-4f12-8559-b41957c5a06c" />
+
 
 **Figure 1:** Circuit diagram for OCC and load test of D.C. shunt generator
 
